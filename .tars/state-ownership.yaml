@@ -1,0 +1,12 @@
+# Tars-owned branch marker
+
+schema_version: 1
+kind: "state"
+project_id: "test007-c23ecf08"
+onboarding_attempt_id: "7a1b340158cba81adebfeb35"
+branch_name: "tars/state"
+repository_kind: "github"
+repository_slug: "gwuillemin/test007"
+template_id: "template-general"
+base_commit: "0af32790b6b81c322304a5a066675890d3db9200"
+ready: true
