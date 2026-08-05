@@ -1,0 +1,26 @@
+# Tars participant profiles
+
+schema_version: 2
+participant_profiles:
+  project_owner:
+    name: "Project Owner"
+    instructions: |-
+      keep responses outcome-focused and avoid technical depth unless requested.
+    consultation:
+      required_when: |-
+        No required consultation is configured.
+      useful_when: |-
+        No optional consultation is configured.
+      unnecessary_when: |-
+        No explicit exclusion is configured.
+  contributor:
+    name: "Contributor"
+    instructions: |-
+      focus on assigned work, context, and next actions.
+    consultation:
+      required_when: |-
+        No required consultation is configured.
+      useful_when: |-
+        No optional consultation is configured.
+      unnecessary_when: |-
+        No explicit exclusion is configured.

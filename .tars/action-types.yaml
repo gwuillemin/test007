@@ -1,0 +1,44 @@
+schema_version: 2
+action_types:
+  documentation:
+    name: Documentation
+    description: Create, update, rewrite, format, or review a human-readable project document.
+    enabled: true
+    ai_instructions: Create this Action when someone asks Tars to create, update, rewrite, format, or review a
+      human-readable project document. The result should appear in Documents. Do not use this type when an
+      existing file is being uploaded for ingestion or when the requested result is a runnable application.
+      Capture the document’s purpose, intended audience, requested format, and desired outcome. Default to
+      Markdown when no format is requested.
+  document_ingestion:
+    name: Document Ingestion
+    description: Import, retain, extract, summarise, or analyse an existing supplied file.
+    enabled: true
+    ai_instructions: Create this Action when someone supplies an existing file and asks Tars to import, store,
+      extract, summarise, or analyse it. Preserve the original source and place any derived outputs in
+      Documents. Do not use this type when the person wants Tars to write a new document from scratch. Capture
+      what should be retained and what analysis, if any, is requested.
+  implementation:
+    name: Implementation
+    description: Build, implement, fix, test, configure, or change an application or repository.
+    enabled: true
+    ai_instructions: Create this Action when someone asks Tars to build, implement, fix, test, configure, or
+      change an application or repository. New runnable applications should appear in Apps. Other code and
+      configuration changes should update the repository. Do not use this type when the person only wants an
+      explanation, research, or a document. Capture what should change and how the result can be checked.
+  research_analysis:
+    name: Research & Analysis
+    description: Investigate, compare, assess, analyse, or recommend options with a durable result.
+    enabled: true
+    ai_instructions: Create this Action when someone asks Tars to investigate, compare, assess, analyse, or
+      recommend options and expects a durable result. Place the resulting report in Documents unless another
+      output is explicitly requested. Do not use this type when the person already knows what they want and is
+      asking Tars to implement it. Capture the question, relevant constraints, and the decision or outcome the
+      research should support.
+  project_configuration:
+    name: Project Configuration
+    description: Change how Tars behaves in this project.
+    enabled: true
+    ai_instructions: Create this Action when someone asks to change how Tars behaves in this project, including
+      project AI instructions, Action Types, Knowledge Item controls, or Participant Profile guidance. Do not
+      use this type for ordinary project documents, applications, or code changes. Capture what behaviour
+      should change and what the new behaviour should achieve.

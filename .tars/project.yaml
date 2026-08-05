@@ -1,0 +1,85 @@
+# Tars project configuration
+
+schema_version: 1
+project:
+  id: "test007-c23ecf08"
+  name: "test007"
+repository:
+  kind: "github"
+  slug: "gwuillemin/test007"
+  default_branch: "main"
+template:
+  id: "template-general"
+  name: "General"
+  category: "General"
+  version: "1.0.0"
+  applied_at: "2026-08-05T13:55:42.835Z"
+branches:
+  state: "tars/state"
+  change_prefix: "tars/changes/"
+  integration_prefix: "tars/integration/"
+  setup: "tars/setup/project"
+setup:
+  initialized: false
+  first_memory_file: "docs/tars/charter.md"
+
+manifest:
+  - path: ".tars/action-types.yaml"
+    kind: "file"
+    purpose: "Defines project Action Types and their AI routing instructions."
+    setup_responsibility: "Project owners maintain Action Types through validated, reviewable project-control changes."
+    required: true
+    applied_hash: "93b29493d0f26db89e14dfa92f3124eabeeec59bdf3a7565e623875ad80e34b4"
+  - path: ".tars/instructions.md"
+    kind: "file"
+    purpose: "Defines the project-specific instructions used by Tars in discussion and repository work."
+    setup_responsibility: "Tars creates during onboarding; project owner reviews later changes."
+    required: true
+    applied_hash: "a5a7011734b266547fd117c8ccee44fe3fbd703b8803ed40e342f43c3a6867aa"
+  - path: ".tars/knowledge-item-types.yaml"
+    kind: "file"
+    purpose: "Defines the enabled state and AI identification controls for the four Knowledge Item identities."
+    setup_responsibility: "Project members maintain Knowledge Item identification controls through the validated Knowledge Items surface."
+    required: true
+    applied_hash: "6e8e0a18bcf543c71c740b6b66dda5280f55a93b70f4cdba2f8cf110b255852b"
+  - path: ".tars/participant-profiles.yaml"
+    kind: "file"
+    purpose: "Maps stable participant-profile IDs to the instructions Tars uses for the authenticated user."
+    setup_responsibility: "Project owner maintains participant-profile source through reviewed changes."
+    required: true
+    applied_hash: "7f340ca7c27f654c2821baaef7f7c517057553f1c834a66812355331fedaf5d0"
+  - path: ".tars/project.yaml"
+    kind: "file"
+    purpose: "Records repository identity, setup state, selected template provenance, branches, and the applied file manifest."
+    setup_responsibility: "Tars creates during onboarding; project owner reviews later changes."
+    required: true
+  - path: "docs/tars/charter.md"
+    kind: "file"
+    purpose: "Captures the project's Goals, Values, and Principles."
+    setup_responsibility: "Project owner completes during first-run setup."
+    required: true
+    applied_hash: "e0a02fd3ec13e0cbcd3937c53e47c62db27d1322e2fcad13cbff6688986c0607"
+  - path: "docs/tars/knowledge-items/assumptions.md"
+    kind: "file"
+    purpose: "Stores one initially empty, project-owned Knowledge Item index."
+    setup_responsibility: "Project team updates through reviewed Markdown changes."
+    required: true
+    applied_hash: "43405b7d436141aac02504deb268dc48e1bcb3697f194ef7e4b879c2b0b6cdb6"
+  - path: "docs/tars/knowledge-items/decisions.md"
+    kind: "file"
+    purpose: "Stores one initially empty, project-owned Knowledge Item index."
+    setup_responsibility: "Project team updates through reviewed Markdown changes."
+    required: true
+    applied_hash: "79323a8cdffd308e0b10dfc01716acb295153927850ac0eab900f12e60c5ed23"
+  - path: "docs/tars/knowledge-items/ideas.md"
+    kind: "file"
+    purpose: "Stores one initially empty, project-owned Knowledge Item index."
+    setup_responsibility: "Project team updates through reviewed Markdown changes."
+    required: true
+    applied_hash: "1867e583b37d1530fb6f407e58b3e2d053def690f78082b8c0ac491226c447a2"
+  - path: "docs/tars/knowledge-items/information.md"
+    kind: "file"
+    purpose: "Stores one initially empty, project-owned Knowledge Item index."
+    setup_responsibility: "Project team updates through reviewed Markdown changes."
+    required: true
+    applied_hash: "54f3da93d76315e2796c9e7467eb93b804013690e316a4c8c1bef7b26f2fb7cc"
