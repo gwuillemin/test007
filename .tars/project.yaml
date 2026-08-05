@@ -20,7 +20,7 @@ branches:
   integration_prefix: "tars/integration/"
   setup: "tars/setup/project"
 setup:
-  initialized: false
+  initialized: true
   first_memory_file: "docs/tars/charter.md"
 
 manifest:
@@ -58,7 +58,7 @@ manifest:
     purpose: "Captures the project's Goals, Values, and Principles."
     setup_responsibility: "Project owner completes during first-run setup."
     required: true
-    applied_hash: "e0a02fd3ec13e0cbcd3937c53e47c62db27d1322e2fcad13cbff6688986c0607"
+    applied_hash: "f9fd451e090f8430db75e91ce062405eb2cfe73bc0e76a2a7f60c0f1f08f3673"
   - path: "docs/tars/knowledge-items/assumptions.md"
     kind: "file"
     purpose: "Stores one initially empty, project-owned Knowledge Item index."
